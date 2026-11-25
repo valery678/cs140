@@ -1,94 +1,94 @@
 
+/* General styling */
 body {
-    font-family: Arial;
-    background-color: #21162e;
-    color: white;
+    font-family: Arial, sans-serif;
+    background-color: #f2f4f8;
     margin: 0;
+    padding: 40px 20px;
 }
 
-header {
-    background-color: purple;
+/* Heading */
+h1 {
     text-align: center;
-    padding: 20px;
+    color: #333;
 }
 
-nav {
-    background-color: #39234d;
+p {
     text-align: center;
-    padding: 15px;
+    color: #666;
 }
 
-nav a {
-    color: white;
-    margin: 10px;
+/* Form styling */
+form {
+    max-width: 450px;
+    margin: 30px auto;
 }
 
-.container {
-    display: flex;
+/* Fieldset */
+fieldset {
+    border: 2px solid #4a90e2;
+    border-radius: 10px;
+    padding: 25px;
+    background-color: white;
 }
 
-main {
-    flex: 3;
-    padding: 20px;
-    min-width: 0;
-}
-
-aside {
-    flex: 1;
-    background-color: #39234d;
-    padding: 20px;
-}
-
-aside a {
-    color: pink;
-}
-
-h2 {
-    color: pink;
-}
-
-table {
-    width: 100%;
-    border-collapse: collapse;
-}
-
-caption {
-    color: pink;
-    padding: 10px;
+/* Legend */
+legend {
+    color: #4a90e2;
+    font-size: 20px;
     font-weight: bold;
+    padding: 0 10px;
 }
 
-th, td {
-    border: 1px solid white;
-    padding: 10px;
-    text-align: left;
+/* Labels */
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #333;
 }
 
-th {
-    background-color: purple;
+/* Input boxes */
+input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
 }
 
-tbody tr:nth-child(even) {
-    background-color: #39234d;
+/* Submit button */
+button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    background-color: #4a90e2;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
 }
 
-footer {
-    background-color: purple;
-    text-align: center;
-    padding: 10px;
+/* Hover effect */
+button:hover {
+    background-color: #2868ad;
 }
 
-@media (max-width: 700px) {
-    nav a {
-        display: block;
+/* Mobile responsive design */
+@media (max-width: 600px) {
+    body {
+        padding: 20px 15px;
     }
 
-    .container {
-        flex-direction: column;
+    input,
+    button {
+        width: 100%;
     }
 
-    th, td {
-        padding: 5px;
-        font-size: 12px;
+    fieldset {
+        padding: 15px;
     }
 }
