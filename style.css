@@ -1,94 +1,126 @@
 
-/* General styling */
+/* General Style */
+
 body {
     font-family: Arial, sans-serif;
-    background-color: #f2f4f8;
+    background-color: #f5f5f5;
+    color: #333333;
     margin: 0;
-    padding: 40px 20px;
 }
 
-/* Heading */
-h1 {
+
+/* Header */
+
+header {
+    background-color: #ffffff;
     text-align: center;
-    color: #333;
+    padding: 20px;
+}
+
+header h1 {
+    color: #a52a2a;
+}
+
+
+/* Navigation */
+
+nav {
+    background-color: #333333;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+}
+
+nav a:hover {
+    background-color: #a52a2a;
+}
+
+nav a.active {
+    background-color: #a52a2a;
+}
+
+
+/* Main Content */
+
+main {
+    width: 80%;
+    margin: auto;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #a52a2a;
 }
 
 p {
-    text-align: center;
-    color: #666;
+    line-height: 1.6;
 }
 
-/* Form styling */
-form {
-    max-width: 450px;
-    margin: 30px auto;
+
+/* Images */
+
+img {
+    max-width: 100%;
+    height: auto;
 }
 
-/* Fieldset */
-fieldset {
-    border: 2px solid #4a90e2;
-    border-radius: 10px;
-    padding: 25px;
-    background-color: white;
+
+/* Links */
+
+a {
+    color: #a52a2a;
 }
 
-/* Legend */
-legend {
-    color: #4a90e2;
-    font-size: 20px;
-    font-weight: bold;
-    padding: 0 10px;
-}
 
-/* Labels */
-label {
-    display: block;
-    margin-top: 15px;
-    margin-bottom: 8px;
-    font-weight: bold;
-    color: #333;
-}
+/* Footer */
 
-/* Input boxes */
-input {
-    width: 100%;
-    box-sizing: border-box;
-    padding: 12px;
-    border: 1px solid #ccc;
-    border-radius: 6px;
-    font-size: 15px;
-}
-
-/* Submit button */
-button {
-    width: 100%;
-    margin-top: 20px;
-    padding: 12px;
-    background-color: #4a90e2;
+footer {
+    background-color: #333333;
     color: white;
-    border: none;
-    border-radius: 6px;
-    font-size: 16px;
-    cursor: pointer;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
 }
 
-/* Hover effect */
-button:hover {
-    background-color: #2868ad;
+
+/* Tablet */
+
+@media screen and (max-width: 768px) {
+
+    main {
+        width: 90%;
+    }
+
 }
 
-/* Mobile responsive design */
-@media (max-width: 600px) {
-    body {
-        padding: 20px 15px;
+
+/* Mobile */
+
+@media screen and (max-width: 600px) {
+
+    main {
+        width: 95%;
     }
 
-    input,
-    button {
-        width: 100%;
+    nav a {
+        display: block;
+        padding: 12px;
+        margin: 5px;
+        background-color: #444444;
     }
 
-    fieldset {
+    section {
         padding: 15px;
     }
+
 }
